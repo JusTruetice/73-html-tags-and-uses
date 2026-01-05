@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>ეს არის ყველა ჰთმლ თეგის თავმყორის თეიბლი</h1>
+        <nav>
+            <a href="#htmltags">ჰთმლ-თეგები</a>
+        </nav>
+    </header>
+    <main>
+        <article>
+            <section id="htmltags">
+                <table class="table">
+                    <caption>HTML თეგების კლასიფიკაცია კატეგორიების მიხედვით</caption>
+                    <thead>
+                        <tr>
+                            <th colspan="18">HTML Tags</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>სტრუქტურული/სემანტიკური თეგები</strong></td>
+                            <td>&lt;html&gt;</td>
+                            <td>&lt;head&gt;</td>
+                            <td>&lt;body&gt;</td>
+                            <td>&lt;header&gt;</td>
+                            <td>&lt;nav&gt;</td>
+                            <td>&lt;main&gt;</td>
+                            <td>&lt;section&gt;</td>
+                            <td>&lt;article&gt;</td>
+                            <td>&lt;aside&gt;</td>
+                            <td>&lt;footer&gt;</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ტექსტური თეგები (Text Content)</strong></td>
+                            <td>&lt;h1&gt;-&lt;h6&gt;</td>
+                            <td>&lt;p&gt;</td>
+                            <td>&lt;span&gt;</td>
+                            <td>&lt;strong&gt;</td>
+                            <td>&lt;b&gt;</td>
+                            <td>&lt;i&gt;</td>
+                            <td>&lt;em&gt;</td>
+                            <td>&lt;mark&gt;</td>
+                            <td>&lt;small&gt;</td>
+                            <td>&lt;br&gt;</td>
+                            <td>&lt;hr&gt;</td>
+                            <td>&lt;pre&gt;</td>
+                            <td>&lt;code&gt;</td>
+                            <td>&lt;sup&gt;</td>
+                            <td>&lt;sub&gt;</td>
+                        </tr>
+                        <tr>
+                            <td><strong>სიის თეგები (Lists)</strong></td>
+                            <td>&lt;ul&gt;</td>
+                            <td>&lt;ol&gt;</td>
+                            <td>&lt;li&gt;</td>
+                            <td>&lt;dl&gt;</td>
+                            <td>&lt;dt&gt;</td>
+                            <td>&lt;dd&gt;</td>
+                        </tr>
+                        <tr id="navigation">
+                            <td><strong>ლინკები და ნავიგაცია</strong></td>
+                            <td>&lt;a&gt;</td>
+                            <td>&lt;nav&gt;</td>
+                        </tr>
+                        <tr>
+                            <td><strong>მედია თეგები</strong></td>
+                            <td>&lt;img&gt;</td>
+                            <td>&lt;video&gt;</td>
+                            <td>&lt;audio&gt;</td>
+                            <td>&lt;source&gt;</td>
+                            <td>&lt;figure&gt;</td>
+                            <td>&lt;figcaption&gt;</td>
+                            <td>&lt;picture&gt;</td>
+                            <td>&lt;track&gt;</td>
+                            <td>&lt;iframe&gt;</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ფორმის თეგები (Forms)</strong></td>
+                            <td>&lt;form&gt;</td>
+                            <td>&lt;fieldset&gt;</td>
+                            <td>&lt;legend&gt;</td>
+                            <td>&lt;label&gt;</td>
+                            <td>&lt;input&gt;</td>
+                            <td>&lt;textarea&gt;</td>
+                            <td>&lt;select&gt;</td>
+                            <td>&lt;option&gt;</td>
+                            <td>&lt;button&gt;</td>
+                            <td>&lt;optgroup&gt;</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ცხრილების თეგები (Tables)</strong></td>
+                            <td>&lt;table&gt;</td>
+                            <td>&lt;caption&gt;</td>
+                            <td>&lt;thead&gt;</td>
+                            <td>&lt;tbody&gt;</td>
+                            <td>&lt;tfoot&gt;</td>
+                            <td>&lt;tr&gt;</td>
+                            <td>&lt;th&gt;</td>
+                            <td>&lt;td&gt;</td>
+                        </tr>
+                        <tr>
+                            <td><strong>კონტეინერული / Layout თეგები</strong></td>
+                            <td>&lt;div (block-level)&gt;</td>
+                            <td>&lt;span (inline)&gt;</td>
+                        </tr>
+                        <tr>
+                            <td><strong>მეტა და რესურსების თეგები</strong></td>
+                            <td>&lt;meta&gt;</td>
+                            <td>&lt;link&gt;</td>
+                            <td>&lt;title&gt;</td>
+                            <td>&lt;style&gt;</td>
+                            <td>&lt;script&gt;</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ინტერაქტიული თეგები</strong></td>
+                            <td>&lt;button&gt;</td>
+                            <td>&lt;details&gt;</td>
+                            <td>&lt;summary&gt;</td>
+                            <td>&lt;dialog&gt;</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="18">უნიკალური HTML თეგების რაოდენობა: 73</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+            <section id="examples">
+                <h2>ტექსტური თეგები</h2>
+                <hr>
+                <p>
+                   პარაგრაფი გამოიყენება მაშინ, როდესაც გაქვს დიდი მოცულობის ტექსტი და 
+                   გსურს მისი ლოგიკურ ნაწილებად დაყოფა, თითოეული აბზაცი უნდა მოაქციო &lt;p&gt; და &lt;/p&gt; ტეგებს შორის. ბრაუზერი ავტომატურად 
+                   ამატებს ცარიელ სივრცეს (margin) თითოეული პარაგრაფის წინ და შემდეგ, რაც ტექსტს უფრო წაკითხვადს ხდის.
+                </p>
+                <p>
+                    <span class="span">HTML-ში &lt;span&gt; თეგი არის Inline (ხაზობრივი) ელემენტი, 
+                        რომელიც გამოიყენება ტექსტის მცირე ნაწილის ან დოკუმენტის გარკვეული
+                         მონაკვეთის გამოსაყოფად და მასზე სტილის მისანიჭებლად.</span> <b>ეს არის &lt;b&gt; უბრალოდ ტექსტს ამსხვილებს სემანტიკური დატვირთვა არ გააჩნია</b>
+                         <i>ეს არის &lt;i&gt; უბრალოდ ტექსტს ხრის, არც მას გააჩნია სემანტიკური დატვირთვა</i>
+                         <strong>ეს არის &lt;strong&gt; მას გააჩნია სემანტიკური დატვირთვა, ბრაუზერს ეუბნება რომ აქ ინახება წასაკითხად მნიშვნელოვანი ინფორმაცია</strong>
+                         <em>ეს არის &lt;em&gt; , ამასაც გააჩნია სემანტიკური მნიშვნელობა, გასხვავებით &lt;i&gt;-გან, თუმცა ერთნაირად აჩენს ვიზუალს ტექსტის მხრივ</em>
+                         <mark>ეს არის &lt;mark&gt;,თეგი გამოიყენება ტექსტის მონიშვნისათვის (Highlight). ის ვიზუალურად ისეთ ეფექტს ქმნის, თითქოს ტექსტს „მარკერი“ გადაუსვით. </mark>
+                         <small>ეს არის &lt;small&gt;,თეგი გამოიყენება ტექსტისთვის, რომელიც შედარებით ნაკლებმნიშვნელოვანია ან წარმოადგენს ე.წ. „წვრილ შრიფტს“.</small>
+                         <p>აქ გამოიყენება <br> &lt;br&gt; თეგი, ის გამოიყენება მაშინ, როდესაც გსურთ ტექსტის ახალ ხაზზე გადატანა აბზაცის (პარაგრაფის) დასრულების გარეშე.</p>
+                         <p>აქ გამოიყენება <hr> &lt;hr&gt; თეგი,ის გამოიყენება შინაარსობრივი თემატური წყვეტის (Thematic Break) აღსანიშნავად და ვიზუალურად ჰორიზონტალურ ხაზს ავლებს გვერდზე.</p>
+                         <pre>ამ აბზაცზე გამოიყენება &lt;pre&gt;ის გამოიყენება მაშინ, როდესაც გსურთ, რომ ბრაუზერმა ტექსტი ზუსტად ისე აჩვენოს, როგორც
+                             ის კოდში გაქვთ ჩაწერილი.           
+                                       მაგალითად ასე
+                        </pre>
+                        <p>&lt;code&gt; თეგი გამოიყენება კომპიუტერული კოდის ფრაგმენტის გამოსაჩენად. ის ბრაუზერს ეუბნება, რომ მასში მოქცეული ტექსტი არ არის ჩვეულებრივი პარაგრაფი,
+                             არამედ პროგრამირების ენის ნაწილი,
+                              ცვლადის სახელი ან ტექნიკური ტერმინი.
+                               გამოიყენეთ ფუნქცია <code>console.log()</code> შეცდომების შესამოწმებლად.
+                        </p>
+                        <p>&lt;sup&gt;,&lt;sub&gt; ეს ორი თეგი გამოიყენება ტექსტის სიმბოლოების 
+                            საბაზისო ხაზის მიმართ <sup>ზემოთ</sup> ან <sub>ქვემოთ</sub> გადასატანად.
+                             ისინი ძალიან მნიშვნელოვანია მათემატიკური ფორმულების,
+                              ქიმიური ელემენტებისა და სხვადასხვა აღნიშვნების სწორად გამოსაჩენად.
+                        </p>
+
+                </p>
+            </section>
+            <section id="examples2">
+                <h2>სიის თეგები</h2>
+                <hr>
+                <h4>&lt;ul&gt; თეგი</h4>
+                <ul>
+                    <li>ეს კონკრეტული მონაკვეთი არის არაორგანიზებული/დაულაგებელი სია.</li>
+                    <li>გამოიყენება ისეთი ჩამონათვალის შესაქმნელად, სადაც ელემენტების თანმიმდევრობას</li>
+                    <li>(ნუმერაციას) მნიშვნელობა არ აქვს.</li>
+                </ul>
+
+                <h4>&lt;ol&gt; თეგი</h4>
+                <ol>
+                    <li>Ordered List-ს (დანომრილი/დალაგებული სია)</li>
+                    <li>ის გამოიყენება მაშინ, როდესაც სიის ელემენტების თანმიმდევრობას აქვს მნიშვნელობა.</li>
+                    <li>ხოლო, ულ-შიც და ოლ-შიც უშუალოდ სიები იქმნება &lt;li&gt;-ის დახმარებით, <b>(list).</b></li>
+                </ol>
+                
+                <h4>&lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt; თეგები</h4>
+                <dl>
+                    <dt>dl (Description List), dt (Description Term), dd (Description Details), თეგები გამოიყენება Description List-ის (აღწერილობითი სიის) შესაქმნელად.</dt>
+                    <dd> წარმოადგენს „სახელი - მნიშვნელობის“ წყვილებს. ეს სტრუქტურა იდეალურია ლექსიკონების, მეტამონაცემების ან ტერმინთა განმარტებებისთვის.</dd>
+                </dl>
+            </section>
+            <section id="examples3">
+                <h2>ლინკები და ნავიგაცია</h2>
+                <hr>
+                <nav>
+                    <a href="#navigation">ეს კონკრეტული ლინკის ნაწილი მოთავსებულია ნავიგაციაში, უშუალოდ ნავიგაცია გამოიყენება footer-ში და header-ში</a>
+                </nav>
+            </section>
+            <section id="examples4">
+                <h2>მედია თეგები</h2>
+                <hr>
+                <figure>
+                    <picture>
+                        <source srcset="images/html.webp" >
+                        <img src="images/images.jpg" width="200">
+                    </picture>
+                    <figcaption>აქ არის მოცემული თეგი &lt;figure&gt;,&lt;picture&gt;,&lt;source&gt;,&lt;img&gt;,&lt;figcaption&gt;
+                        მოკლედ picture-თ გამოგაქვს ფოტოს რამდენიმე სახეობა, პირობითად webp, jpg, png და ასე შემდეგ ბრაუზერი პირველი რომელსაც წაიკითხავს იმ ფოტოს გამოიტანს ხოლო, უშუალოდ ამ ფოტოებს ურთავ source- თეგის გამოყენებით,
+                        მაგრამ თუ პირობითად არცერთ ფოტოს არ კითხულობს, მაშინ გამოიტანს img-თეგში ჩასმულ ფოტოს, ამ თეგის გამოყენება picture-ში აუცილებელია, ხოლო უშუალოდ ეს ტექსტი და ფოტოც მოთავსებულია,figure-ში , და ტექსტი ჩაწერილია figcaption-ში
+                        ეს მაშინ კეთდება როდესაც გსურს რომ ფოტოს დაურთო აღწერა, ფოტოს გარდა შეგიძლია გამოიყენო ვიდეო მასალაც, სემანტიკურად მისასალმებელია პირიქით.
+                    </figcaption>
+                </figure>
+                
+                <figure>
+                    <video controls>
+                        <source src="movie.mp4" type="video/mp4">
+                    </video>
+                    <audio controls muted>
+                        <source src="audio.mp3" type="audio/mpeg">
+                    </audio>
+                    <figcaption>ამ მონაკვეთში ჩვენ გამოვიყენეთ &lt;video&gt;, &lt;audio&gt; თეგები, აქ დიდად ვერაფერს ახსნი, რასაც ხედავთ ეგ არის მისი ფუნქციონალი</figcaption>
+                </figure>
+                <p>
+                    აქვე დავამატებ ბოლო თეგს, რომლის გამოყენება ფაქტობრივად არ მოგიწევთ, ეს თეგი ვიდეოებს ამატებს
+                    subtitleb-ს ან caption-ებს. ეს არის &lt;track&gt; გამოყენება იუთუბში ნახეთ ან დაგუგლეთ.
+                </p>
+            </section>
+            <section id="examples5">
+                <h2>ფორმის თეგები (Forms)</h2>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>მოკლედ ეს არის  &lt;legend&gt; თეგი რომელიც ერთ  &lt;fieldset&gt;-ში ერთხელ იწერება</legend>
+
+                        <label for="name">ეს არის თეგი &lt;label&gt;</label>
+                        <input type="text" id="name" name="nameone" placeholder="ამის უკან კი იმალება input" required>
+                    </fieldset>
+                    <p> აქ მთავარი გასათვალისწინებელი ფაქტორი არის input-ი რომელსაც გააჩნია მრავალი ტიპი, აქ დაგუგლვა მოგიწევთ და თითოეულის შესწავლა.</p>
+                    <fieldset>
+                        <legend>აქ იქნება გამოყენებული &lt;textarea&gt;</legend>
+                        
+                        <label for=textarea>textarea</label>
+                        <textarea></textarea>
+                    </fieldset>
+                    <fieldset>
+                        <label for="cars">&lt;select&gt; თეგი</label>
+
+                        <select name="cars" id="cars">
+                        <option value="volvo">მერსედესი</option>
+                        <option value="saab">ჟიგული</option>
+                        <option value="mercedes">და სხვა</option>
+                        <option value="audi">დანარჩენი მანქანა</option>
+                        </select>
+                    </fieldset>
+                    <button type="submit">ეს არის &lt;button&gt; თეგი</button>
+                </form>
+            </section>
+            <section id="examples6">
+                <h2>ცხრილების თეგები (Tables)</h2>
+                <p>
+                    &lt;Table&gt; თეგი უკვე გამოყენებულია და პრაქტიკაში შეგიძლიათ ნახოთ ის ცხრილი სადაც ჰთმლ თეგებია მოცემული
+                    <a href="#navigation">დააჭირე სანახავად</a>
+                </p>
+            </section>
+            <section id="examples7">
+                <h2>კონტეინერული / Layout თეგები</h2>
+                <p>&lt;span&gt; და &lt;div&gt; თეგებს მე მგონი ახსნა არ სჭირდება</p>
+            </section>
+            <section id="examples8">
+                <h2>მეტა და რესურსების თეგები</h2>
+                <p>ეს გამოყენება head-ში მომხმარებლისთვის არის უხილავი, ამასაც ახსნა არ სჭირდება კი იცით ისედაც</p>
+            </section>
+            <section id="examples9">
+                <h2>ინტერაქტიული თეგები</h2>
+                <p>ეს ნაწილი სჯობს დაგუგლოთ უკეთ გაიგებთ პრაქტიკაში როგორ გამოიყენება</p>
+            </section>
+        </article>
+    </main>
+    <footer>
+        <p>მადლობა ყურადღებისთვის</p>
+    </footer>
+</body>
+
+</html>
